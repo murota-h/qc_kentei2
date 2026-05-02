@@ -1,11 +1,11 @@
 {
-    "name": "qc_kentei2",
-    "short_name": "qc_kentei2",
+    "name": "QC検定2級学習ガイド",
+    "short_name": "QC検定2級",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "QC検定2級学習ガイド",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
